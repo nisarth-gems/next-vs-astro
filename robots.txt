@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://next-vs-astro.pages.dev/sitemap.xml
